@@ -33,6 +33,7 @@ CACHE_DIR = ROOT_DIR / "build" / "win64_cache"
 STAGE_DIR = ROOT_DIR / "build" / "win64_stage" / APP_NAME
 DIST_DIR = ROOT_DIR / "dist"
 OUT_ZIP = DIST_DIR / f"{APP_NAME}-{VERSION}-win64.zip"
+OUT_SETUP = DIST_DIR / f"{APP_NAME}-{VERSION}-Setup.exe"
 
 LAUNCH_PYW = """\"\"\"Zero-console Windows 11 entry script for portable MediaDownloader.\"\"\"
 
@@ -302,6 +303,29 @@ def main() -> None:
 
     size_mb = OUT_ZIP.stat().st_size / (1024 * 1024)
     print(f"==> Built Windows 11 portable bundle: {OUT_ZIP} ({size_mb:.1f} MB, {file_count} files)")
+
+    # 9. Build Windows 11 Setup.exe installer via NSIS (if makensis is installed)
+    makensis = shutil.which("makensis")
+    nsi_script = ROOT_DIR / "packaging" / "installer.nsi"
+    if makensis and nsi_script.exists():
+        print(f"==> Building Windows 11 installer {OUT_SETUP.name} via NSIS (LZMA solid)...")
+        if OUT_SETUP.exists():
+            OUT_SETUP.unlink()
+        subprocess.run(
+            [
+                makensis,
+                f"-DVERSION={VERSION}",
+                f"-DSTAGE_DIR={STAGE_DIR}",
+                f"-DOUT_FILE={OUT_SETUP}",
+                str(nsi_script),
+            ],
+            cwd=str(ROOT_DIR / "packaging"),
+            check=True,
+        )
+        setup_mb = OUT_SETUP.stat().st_size / (1024 * 1024)
+        print(f"==> Built Windows 11 installer: {OUT_SETUP} ({setup_mb:.1f} MB)")
+    else:
+        print("    [info] makensis (NSIS) not found; skipped Setup.exe installer build.")
 
 
 if __name__ == "__main__":

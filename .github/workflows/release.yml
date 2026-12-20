@@ -24,7 +24,7 @@ jobs:
             python3 python3-gi python3-gi-cairo python3-pil \
             gir1.2-gtk-4.0 gir1.2-adw-1 \
             ffmpeg yt-dlp squashfs-tools curl \
-            gcc-mingw-w64-x86-64 desktop-file-utils
+            gcc-mingw-w64-x86-64 nsis desktop-file-utils
 
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
@@ -35,7 +35,7 @@ jobs:
       - name: Build Linux x86_64 AppImage
         run: ./packaging/build_appimage.sh
 
-      - name: Build Windows 11 portable ZIP (with native MediaDownloader.exe)
+      - name: Build Windows 11 portable ZIP & Setup.exe installer
         run: |
           python3 packaging/fetch_win64_deps.py
           python3 packaging/build_win64.py
@@ -55,4 +55,5 @@ jobs:
             dist/*.deb
             dist/*.AppImage
             dist/*.zip
+            dist/*-Setup.exe
             dist/SHA256SUMS.txt

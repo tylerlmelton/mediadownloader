@@ -44,7 +44,9 @@ Grab the latest builds from the [Releases](https://github.com/tylerlmelton/media
   chmod +x ./MediaDownloader-1.0.0-x86_64.AppImage
   ./MediaDownloader-1.0.0-x86_64.AppImage
   ```
-- **Windows 11 64-bit (Portable `.zip`)**:
+- **Windows 11 64-bit Installer (`.exe`, recommended)**:
+  Download and run `MediaDownloader-1.0.0-Setup.exe` — installs per-user with Start Menu/Desktop shortcuts, optional launch-on-startup, Apps & Features registration, and an uninstaller (no admin prompt required).
+- **Windows 11 64-bit Portable (`.zip`)**:
   Unzip `MediaDownloader-1.0.0-win64.zip` and double-click `MediaDownloader.exe` (or run `Create Shortcuts.vbs` to add Desktop and Start Menu shortcuts).
 
 ## Running from Source
@@ -72,7 +74,7 @@ python -m mediadownloader.win_main
   ```bash
   ./packaging/build_appimage.sh
   ```
-- **Windows 11 portable `.zip`** (built from Linux; install `gcc-mingw-w64-x86-64` for the native `MediaDownloader.exe` launcher):
+- **Windows 11 installer (`Setup.exe`) & portable `.zip`** (built from Linux; install `gcc-mingw-w64-x86-64` and `nsis`):
   ```bash
   python3 ./packaging/fetch_win64_deps.py
   python3 ./packaging/build_win64.py
