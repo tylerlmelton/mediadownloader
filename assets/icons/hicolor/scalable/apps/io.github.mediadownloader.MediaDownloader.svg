@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff3b5c"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#bg)"/>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#shine)"/>
+  <rect x="20" y="20" width="216" height="216" rx="48" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="3"/>
+  <!-- Downward arrow -->
+  <path d="M128 56 C136 56 142 62 142 70 L142 132 L166 108 C172 102 181 102 187 108 C193 114 193 123 187 129 L138 178 C132 184 124 184 118 178 L69 129 C63 123 63 114 69 108 C75 102 84 102 90 108 L114 132 L114 70 C114 62 120 56 128 56 Z" fill="#ffffff"/>
+  <!-- Vault tray bar -->
+  <rect x="64" y="186" width="128" height="20" rx="10" fill="#ffffff" fill-opacity="0.95"/>
+</svg>

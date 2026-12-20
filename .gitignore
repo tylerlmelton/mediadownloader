@@ -1,0 +1,31 @@
+# Build artifacts & release binaries (publish via GitHub Releases, not git)
+build/
+dist/
+*.deb
+*.AppImage
+*.squashfs
+*.zip
+*.tar.gz
+*.o
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+.venv-win/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

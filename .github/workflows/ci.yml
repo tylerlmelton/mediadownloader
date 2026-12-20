@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-package:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Linux dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            python3 python3-gi python3-gi-cairo python3-pil \
+            gir1.2-gtk-4.0 gir1.2-adw-1 \
+            ffmpeg yt-dlp desktop-file-utils
+
+      - name: Byte-compile all Python modules
+        run: python3 -m compileall -q mediadownloader tests packaging
+
+      - name: Validate desktop entry
+        run: desktop-file-validate packaging/mediadownloader.desktop
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Verify Debian package build
+        run: |
+          chmod +x packaging/build_deb.sh bin/mediadownloader assets/generate_assets.py
+          ./packaging/build_deb.sh
+          dpkg-deb -I dist/mediadownloader_*.deb
+          dpkg-deb -c dist/mediadownloader_*.deb | grep -qv "ui_win"

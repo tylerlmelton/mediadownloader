@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Launcher script for MediaDownloader."""
+
+import os
+import sys
+from pathlib import Path
+
+# Support AppImage, source checkout, and installed /usr/lib/mediadownloader
+_script_dir = Path(__file__).resolve().parent
+_candidates = [
+    _script_dir.parent,
+    _script_dir.parent / "lib" / "mediadownloader",
+    Path("/usr/lib/mediadownloader"),
+]
+for _c in _candidates:
+    if (_c / "mediadownloader" / "__init__.py").exists():
+        if str(_c) not in sys.path:
+            sys.path.insert(0, str(_c))
+        break
+
+from mediadownloader.config import migrate_legacy_tubevault_data
+from mediadownloader.engine import activate_managed_ytdlp
+
+migrate_legacy_tubevault_data()
+activate_managed_ytdlp()
+
+from mediadownloader.main import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

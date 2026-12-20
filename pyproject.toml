@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediadownloader"
+version = "1.0.0"
+description = "Cross-platform desktop video & audio downloader (GTK 4 on Linux, Fluent Qt 6 on Windows 11) powered by yt-dlp and ffmpeg"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Tyler Melton", email = "tylerlmelton@gmail.com" },
+]
+keywords = ["video", "audio", "downloader", "yt-dlp", "ffmpeg", "gtk4", "libadwaita", "pyside6", "windows11"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: GTK",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+dependencies = [
+    "yt-dlp",
+]
+
+[project.optional-dependencies]
+windows = [
+    "PySide6-Essentials>=6.7",
+]
+
+[project.urls]
+Homepage = "https://github.com/tylerlmelton/mediadownloader"
+Repository = "https://github.com/tylerlmelton/mediadownloader"
+Issues = "https://github.com/tylerlmelton/mediadownloader/issues"
+
+[project.gui-scripts]
+mediadownloader = "mediadownloader.main:main"
+mediadownloader-win = "mediadownloader.win_main:main"
+
+[tool.setuptools.packages.find]
+include = ["mediadownloader*"]
+
+[tool.setuptools.package-data]
+"mediadownloader.ui" = ["style.css"]

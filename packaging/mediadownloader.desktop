@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=MediaDownloader
+GenericName=Video & Audio Downloader
+Comment=Download videos, audio, playlists, and tracked channels with yt-dlp and ffmpeg
+Exec=/usr/bin/mediadownloader %U
+Terminal=false
+Type=Application
+Icon=io.github.mediadownloader.MediaDownloader
+Categories=Network;FileTransfer;
+Keywords=video;audio;mp3;mp4;downloader;playlist;youtube;vimeo;soundcloud;yt-dlp;
+StartupNotify=true
+StartupWMClass=io.github.mediadownloader.MediaDownloader
+MimeType=x-scheme-handler/mediadownloader;
