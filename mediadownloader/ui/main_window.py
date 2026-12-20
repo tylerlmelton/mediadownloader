@@ -944,7 +944,7 @@ class MainWindow(Adw.ApplicationWindow):
             developer_name="Tyler Melton",
             comments=DESCRIPTION,
             website=HOMEPAGE,
-            license_type=Gtk.License.MIT_X11,
+            license_type=Gtk.License.GPL_3_0,
         )
         about.present(self)
 

@@ -46,6 +46,7 @@ install -m 0644 "$ROOT_DIR/assets/chime.wav" "$BUILD_ROOT/usr/share/$PKG_NAME/ch
 
 # Install docs & copyright
 install -m 0644 "$ROOT_DIR/LICENSE" "$BUILD_ROOT/usr/share/doc/$PKG_NAME/copyright"
+install -m 0644 "$ROOT_DIR/THIRD-PARTY-LICENSES.md" "$BUILD_ROOT/usr/share/doc/$PKG_NAME/THIRD-PARTY-LICENSES.md"
 install -m 0644 "$ROOT_DIR/README.md" "$BUILD_ROOT/usr/share/doc/$PKG_NAME/README.md"
 
 # Compute Installed-Size (in KiB)

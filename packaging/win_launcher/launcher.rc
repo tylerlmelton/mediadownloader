@@ -20,7 +20,7 @@ BEGIN
             VALUE "FileDescription",  "MediaDownloader - Video & Audio Downloader"
             VALUE "FileVersion",      "1.0.0.0"
             VALUE "InternalName",     "MediaDownloader"
-            VALUE "LegalCopyright",   "Copyright (c) 2026 Tyler Melton (MIT License)"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Tyler Melton (GPLv3)"
             VALUE "OriginalFilename", "MediaDownloader.exe"
             VALUE "ProductName",      "MediaDownloader"
             VALUE "ProductVersion",   "1.0.0"

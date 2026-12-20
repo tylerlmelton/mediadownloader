@@ -33,7 +33,7 @@ VIAddVersionKey "CompanyName" "${PUBLISHER}"
 VIAddVersionKey "FileDescription" "${APP_NAME} Setup"
 VIAddVersionKey "FileVersion" "${VERSION}.0"
 VIAddVersionKey "ProductVersion" "${VERSION}"
-VIAddVersionKey "LegalCopyright" "Copyright (c) 2026 ${PUBLISHER} (MIT License)"
+VIAddVersionKey "LegalCopyright" "Copyright (c) 2026 ${PUBLISHER} (GPLv3)"
 
 ; Modern UI configuration
 !define MUI_ABORTWARNING

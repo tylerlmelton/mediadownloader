@@ -1145,7 +1145,7 @@ class AboutDialog(QDialog):
         lay.addWidget(d)
 
         ver, src = get_ytdlp_version_info()
-        eng = QLabel(f"Engine: yt-dlp {ver} ({src})\nLicense: MIT · {HOMEPAGE}")
+        eng = QLabel(f"Engine: yt-dlp {ver} ({src})\nLicense: GPLv3 · {HOMEPAGE}")
         eng.setObjectName("DimLabel")
         eng.setAlignment(Qt.AlignmentFlag.AlignCenter)
         lay.addWidget(eng)

@@ -7,7 +7,7 @@ name = "mediadownloader"
 version = "1.0.0"
 description = "Cross-platform desktop video & audio downloader (GTK 4 on Linux, Fluent Qt 6 on Windows 11) powered by yt-dlp and ffmpeg"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "GPL-3.0-or-later" }
 requires-python = ">=3.10"
 authors = [
     { name = "Tyler Melton", email = "tylerlmelton@gmail.com" },
@@ -18,7 +18,7 @@ classifiers = [
     "Environment :: X11 Applications :: GTK",
     "Environment :: Win32 (MS Windows)",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Operating System :: POSIX :: Linux",
     "Operating System :: Microsoft :: Windows :: Windows 11",
     "Programming Language :: Python :: 3",

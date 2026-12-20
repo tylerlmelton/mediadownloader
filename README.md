@@ -1,7 +1,7 @@
 # MediaDownloader
 
 [![CI](https://github.com/tylerlmelton/mediadownloader/actions/workflows/ci.yml/badge.svg)](https://github.com/tylerlmelton/mediadownloader/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 A clean-room, open-source desktop video and audio downloader powered by **`yt-dlp`** and **`ffmpeg`**, with native UIs for **Linux (GTK 4 + Libadwaita)** and **Windows 11 (Fluent Design Qt 6 / PySide6)**.
 
@@ -92,4 +92,5 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-[MIT](LICENSE) © 2026 Tyler Melton
+[GNU General Public License v3.0 or later (GPLv3+)](LICENSE) © 2026 Tyler Melton.  
+See [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) for licenses of bundled open-source components (`yt-dlp`, `FFmpeg`, `Deno`, `GTK 4`, `Libadwaita`, `PySide6`, `Python`, and `AppImage runtime`).

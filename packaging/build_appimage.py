@@ -353,6 +353,8 @@ def main() -> None:
     shutil.copy2(ROOT_DIR / "bin" / "mediadownloader", usr_bin / "mediadownloader")
     (usr_bin / "mediadownloader").chmod(0o755)
     shutil.copy2(ROOT_DIR / "assets" / "chime.wav", usr_share / "mediadownloader" / "chime.wav")
+    shutil.copy2(ROOT_DIR / "LICENSE", usr_share / "mediadownloader" / "LICENSE")
+    shutil.copy2(ROOT_DIR / "THIRD-PARTY-LICENSES.md", usr_share / "mediadownloader" / "THIRD-PARTY-LICENSES.md")
 
     # 2. Bundle Python interpreter + stdlib + gi + cairo
     real_py = Path(os.path.realpath(sys.executable))

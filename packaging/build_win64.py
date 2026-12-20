@@ -281,11 +281,13 @@ def main() -> None:
         print("    [warning] x86_64-w64-mingw32-gcc not found; falling back to MediaDownloader.vbs")
         (STAGE_DIR / "MediaDownloader.vbs").write_bytes(LAUNCHER_VBS.replace("\n", "\r\n").encode("utf-8"))
 
-    # 8. Write Windows entry script, CLI launcher & README (CRLF line endings for .bat/.vbs/.txt)
+    # 8. Write Windows entry script, CLI launcher, licenses & README (CRLF line endings for .bat/.vbs/.txt)
     (STAGE_DIR / "launch_win.pyw").write_text(LAUNCH_PYW, encoding="utf-8")
     (STAGE_DIR / "MediaDownloader.bat").write_bytes(LAUNCHER_BAT.replace("\n", "\r\n").encode("utf-8"))
     (STAGE_DIR / "Create Shortcuts.vbs").write_bytes(CREATE_SHORTCUTS_VBS.replace("\n", "\r\n").encode("utf-8"))
     (STAGE_DIR / "README-Windows.txt").write_bytes(README_WIN.replace("\n", "\r\n").encode("utf-8"))
+    shutil.copy2(ROOT_DIR / "LICENSE", STAGE_DIR / "LICENSE.txt")
+    shutil.copy2(ROOT_DIR / "THIRD-PARTY-LICENSES.md", STAGE_DIR / "THIRD-PARTY-LICENSES.md")
 
     # 8. Compress into dist/MediaDownloader-1.0.0-win64.zip
     DIST_DIR.mkdir(parents=True, exist_ok=True)
