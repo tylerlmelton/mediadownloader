@@ -3,6 +3,7 @@
 [![CI](https://github.com/tylerlmelton/mediadownloader/actions/workflows/ci.yml/badge.svg)](https://github.com/tylerlmelton/mediadownloader/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Third-Party Licenses](https://img.shields.io/badge/Third--Party-Licenses-informational.svg)](THIRD-PARTY-LICENSES.md)
+[![Download](https://img.shields.io/badge/Download-v1.0.0-brightgreen.svg)](#download-prebuilt-releases)
 
 A clean-room, open-source desktop video and audio downloader powered by **`yt-dlp`** and **`ffmpeg`**, with native UIs for **Linux (GTK 4 + Libadwaita)** and **Windows 11 (Fluent Design Qt 6 / PySide6)**.
 
