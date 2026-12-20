@@ -5,6 +5,19 @@
 
 A clean-room, open-source desktop video and audio downloader powered by **`yt-dlp`** and **`ffmpeg`**, with native UIs for **Linux (GTK 4 + Libadwaita)** and **Windows 11 (Fluent Design Qt 6 / PySide6)**.
 
+## Screenshots
+
+| Video Formats | Video Quality |
+| :---: | :---: |
+| ![Video Formats](screenshots/screenshot1.png) | ![Video Quality](screenshots/screenshot2.png) |
+
+| Audio-Only Formats | Audio Bitrate |
+| :---: | :---: |
+| ![Audio-Only Formats](screenshots/screenshot3.png) | ![Audio Bitrate](screenshots/screenshot4.png) |
+
+### System Tray Indicator & Quick Controls
+![System Tray Indicator](screenshots/screenshot5.png)
+
 ## Features
 
 - **1,000+ Supported Sites**: YouTube, YouTube Music, Vimeo, SoundCloud, Bandcamp, Twitch, TikTok, Instagram, Twitter/X, Reddit, Facebook, Dailymotion, Rumble, Kick, Bilibili, Odysee, and any other site supported by `yt-dlp`.
